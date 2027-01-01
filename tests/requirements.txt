@@ -1,6 +1,6 @@
 # Test-only tools: Plumb itself ships with none (standard library only).
 # pytest-xdist runs the tests in parallel (`-n auto`); CI runs the speed tests alone after it (`-m speed`).
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
 # The browser tests use this exact Playwright, and so its exact Chromium, on CI and on your machine alike, so a page
 # check that passes here passes there. CI (.github/workflows/test.yml), TEST.md and AGENTS.md install from this file;
 # Dependabot proposes each new version as its own pull request, which runs the suite on CI first.
